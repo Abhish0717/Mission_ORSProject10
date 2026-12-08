@@ -27,4 +27,12 @@ public class HotelCtl extends BaseCtl<HotelForm, HotelDTO, HotelServiceInt> {
 		res.addResult("studentList", list);
 		return res;
 	}
+	
+//	@GetMapping("preload")
+//	public ORSResponse preload() {
+//		ORSResponse res = new ORSResponse(true);
+//		List<HotelDTO> list = hotelService.search(new HotelDTO(), userContext);
+//		res.addResult("studentList", list);
+//		return res;
+//	}
 }
